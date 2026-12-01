@@ -105,12 +105,12 @@
     "status": "up",
     "uptime": "99.74%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "99.97%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "99.52%",
     "uptimeYear": "98.53%",
     "time": 1974,
     "timeDay": 858,
-    "timeWeek": 1592,
+    "timeWeek": 1615,
     "timeMonth": 1689,
     "timeYear": 1966,
     "dailyMinutesDown": {
@@ -218,7 +218,7 @@
     "timeDay": 1458,
     "timeWeek": 1847,
     "timeMonth": 1876,
-    "timeYear": 1990,
+    "timeYear": 1989,
     "dailyMinutesDown": {
       "2025-12-08": 107,
       "2025-12-16": 80,
