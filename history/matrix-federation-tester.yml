@@ -1,7 +1,7 @@
 url: https://federationtester.matrix.org/api/report?server_name=supersandro.de
-status: down
+status: up
 code: 200
-responseTime: 3352
-lastUpdated: 2026-12-21T18:26:21.238Z
+responseTime: 1076
+lastUpdated: 2026-12-21T18:33:00.672Z
 startTime: 2021-04-15T19:19:51.000Z
 generator: Upptime <https://github.com/upptime/upptime>
